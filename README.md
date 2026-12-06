@@ -7,7 +7,19 @@
 **Current Version:** 0.28.2
 
 ---
+<img width="1440" height="900" alt="Screenshot 2026-12-05 at 7 41 40 PM" src="https://github.com/user-attachments/assets/329b3a35-d38c-4cdd-bcdb-0fbe29908b7f" />
+<img width="490" height="536" alt="Screenshot 2026-12-05 at 7 47 07 PM" src="https://github.com/user-attachments/assets/f2b0fac6-48af-4d3d-88e8-e5333b5341c1" />
+<img width="1440" height="900" alt="Screenshot 2026-12-05 at 7 41 57 PM" src="https://github.com/user-attachments/assets/dc13ca79-7046-4275-9e59-b236ade9f668" />
+<img width="1440" height="900" alt="Screenshot 2026-12-05 at 7 42 13 PM" src="https://github.com/user-attachments/assets/70b91fa1-7060-4301-acd9-1acb6f58425d" />
+<img width="1440" height="900" alt="Screenshot 2026-12-05 at 7 42 23 PM" src="https://github.com/user-attachments/assets/7a974cfd-77f4-4e54-bfc4-154a92de36a0" />
+<img width="1440" height="900" alt="Screenshot 2026-12-05 at 7 42 33 PM" src="https://github.com/user-attachments/assets/b75cf8b2-9ebb-455c-8e7c-8cc462119c7c" />
+<img width="1440" height="900" alt="Screenshot 2026-12-05 at 7 42 58 PM" src="https://github.com/user-attachments/assets/681c5416-d9eb-4bb2-80f9-aa8aa1f3843d" />
+<img width="1440" height="900" alt="Screenshot 2026-12-05 at 7 43 11 PM" src="https://github.com/user-attachments/assets/a7f11299-1d72-4d5d-aa35-69f07ade3e3c" />
+<img width="1440" height="900" alt="Screenshot 2026-12-05 at 7 43 30 PM" src="https://github.com/user-attachments/assets/67b143b7-6170-4634-b7dc-9bc9d57c9a5e" />
+<img width="1440" height="900" alt="Screenshot 2026-12-05 at 7 43 39 PM" src="https://github.com/user-attachments/assets/95720d8e-ce9f-4090-a801-8a2e6b9febae" />
+<img width="1440" height="900" alt="Screenshot 2026-12-05 at 7 44 05 PM" src="https://github.com/user-attachments/assets/1276eebe-1435-4b41-9259-a03018b870cd" />
 
+---
 ## Core Features
 
 ### Synthesis & Sound Engine
