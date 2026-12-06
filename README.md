@@ -84,6 +84,15 @@ signed with a paid developer certificate, so the first time, your computer warns
 With the Claude desktop app open, double-click `Evenkeel.mcpb` from the zip, then in Evenkeel switch on
 *Display > Allow AI assistants*.
 
+## History!
+<img width="845" height="683" alt="Screenshot 2026-12-05 at 7 28 36 PM" src="https://github.com/user-attachments/assets/a9ae1c7f-7b0c-4d00-b85e-398ac465bceb" />
+
+I have fond memories of my old man composing on his Yamaha SY77 during the '90s. Over the years, he created many memorable pieces—ones that I began to worry would be lost forever due to tape degradation and obsolescence.
+
+I've since inherited my father's synth, but playing these floppy disks back is impossible due to a dry-rotted floppy drive belt and a drained CMOS battery soldered to the main board, among other minor wear and tear. In short, I needed a different way to play back the files from my father's archives.
+
+That's what Evenkeel is. Named after one of his pieces—and built with assistance from Claude to fill in the gaps beyond my domain knowledge in FM synthesis and software development—it finally brought those tracks back to life. It was admittedly bittersweet hearing my father's music again, and I think he would appreciate me sharing this personal project with others.
+
 ## Support
 
 Evenkeel is free and stays free: a spare-time project, made and tested by one person. If it's earned a place in your
